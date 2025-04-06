@@ -1,0 +1,1 @@
+To get help, please visit [https://github.com/Chieko-Seren/OpenKimi/tree/main/docs](https://github.com/Chieko-Seren/OpenKimi/tree/main/docs).
